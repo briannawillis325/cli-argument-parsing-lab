@@ -1,0 +1,8 @@
+schema: "classroom50/repo-config/v1"
+classroom: "cis301"
+assignment: "2-1-command-line-argument-parsing-lab"
+secret: "832yajym"
+owner:
+  username: "briannawillis325"
+  id: 130346524
+  accepted_at: "2026-09-22T17:37:37Z"
